@@ -52,9 +52,7 @@ Awards and scholarships
 
 Service
 ======
-* Peer reviewer for *PLOS ONE*
-* Organizer, IV Jornada Nacional de Cultivos de Invierno, 2024
-* Undergraduate thesis committee member, Facultad de Agronomía, 2021
+* Representative of the Facultad de Agronomía at Uruguay's national barley and wheat sector roundtables: Mesa Nacional de Entidades de Cebada Cervecera (MNECC) and Mesa Nacional de Trigo (MNT)
 
 Languages
 ======
